@@ -1,9 +1,9 @@
 {
- "version": "2.4.10",
+ "version": "2.4.11",
  "fecha": "2026-12-01",
- "notas": "2.4.10: reparto en renglones, elegir cliente de un clic, venta con pedidos abajo, arreglo del error 403 de la copia en la nube.",
+ "notas": "2.4.11: Reparto con pestanas y arrastrar, leido de la nube; encabezado sin cortes.",
  "zip": {
-  "url": "https://github.com/Tortirey/panaderia-actualizaciones/releases/download/v2.4.10/PanaderiaPOS_2.4.10.zip",
+  "url": "https://github.com/Tortirey/panaderia-actualizaciones/releases/download/v2.4.11/PanaderiaPOS_2.4.11.zip",
   "requiere_desde": "2.4.0"
  },
  "completo": {
