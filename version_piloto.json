@@ -1,9 +1,9 @@
 {
- "version": "2.4.7",
- "fecha": "2026-11-26",
- "notas": "2.4.7: la nube al centro (firma en notas a credito, cuenta de la caja, catalogo en la nube, sin casillas de Nube total)",
+ "version": "2.4.8",
+ "fecha": "2026-12-01",
+ "notas": "2.4.8: interfaz nueva (6 lugares, Inicio, Ctrl+K, tarjetas en Vender, Deshacer); sin mandos (todas las PCs iguales, Merida caja central); un solo inicio de sesion; ventas con folio de la nube; copia completa en la nube; existencia recontada cuenta para pedidos; compras no se repiten; ruta manual; No",
  "zip": {
-  "url": "https://github.com/Tortirey/panaderia-actualizaciones/releases/download/v2.4.7/PanaderiaPOS_2.4.7.zip",
+  "url": "https://github.com/Tortirey/panaderia-actualizaciones/releases/download/v2.4.8/PanaderiaPOS_2.4.8.zip",
   "requiere_desde": "2.4.0"
  },
  "completo": {
