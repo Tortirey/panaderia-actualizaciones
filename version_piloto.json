@@ -1,9 +1,9 @@
 {
- "version": "2.4.8",
+ "version": "2.4.9",
  "fecha": "2026-12-01",
- "notas": "2.4.8: interfaz nueva (6 lugares, Inicio, Ctrl+K, tarjetas en Vender, Deshacer); sin mandos (todas las PCs iguales, Merida caja central); un solo inicio de sesion; ventas con folio de la nube; copia completa en la nube; existencia recontada cuenta para pedidos; compras no se repiten; ruta manual; No",
+ "notas": "2.4.9: venta e Inicio nuevos, mapa de ruta, letra DejaVu, cobrar a sucursal, la nube se pone al dia sola, tarjetas y totales sin cortar.",
  "zip": {
-  "url": "https://github.com/Tortirey/panaderia-actualizaciones/releases/download/v2.4.8/PanaderiaPOS_2.4.8.zip",
+  "url": "https://github.com/Tortirey/panaderia-actualizaciones/releases/download/v2.4.9/PanaderiaPOS_2.4.9.zip",
   "requiere_desde": "2.4.0"
  },
  "completo": {
