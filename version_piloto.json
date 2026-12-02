@@ -1,9 +1,9 @@
 {
- "version": "2.4.11",
- "fecha": "2026-12-01",
- "notas": "2.4.11: Reparto con pestanas y arrastrar, leido de la nube; encabezado sin cortes.",
+ "version": "2.4.12",
+ "fecha": "2026-12-02",
+ "notas": "2.4.12: nomina en la nube (solo admin, con NIP revisado por la nube); la nube aparta numeros de pedido/nota/abono/gasto para cada computadora y nadie pisa a otro; ninguna computadora es indispensable; cierre con 'Todo guardado en la nube'; Reparto en vivo (el orden lo publica la web y la PC lo muest",
  "zip": {
-  "url": "https://github.com/Tortirey/panaderia-actualizaciones/releases/download/v2.4.11/PanaderiaPOS_2.4.11.zip",
+  "url": "https://github.com/Tortirey/panaderia-actualizaciones/releases/download/v2.4.12/PanaderiaPOS_2.4.12.zip",
   "requiere_desde": "2.4.0"
  },
  "completo": {
