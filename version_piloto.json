@@ -1,9 +1,9 @@
 {
- "version": "2.4.12",
+ "version": "2.4.13",
  "fecha": "2026-12-02",
- "notas": "2.4.12: nomina en la nube (solo admin, con NIP revisado por la nube); la nube aparta numeros de pedido/nota/abono/gasto para cada computadora y nadie pisa a otro; ninguna computadora es indispensable; cierre con 'Todo guardado en la nube'; Reparto en vivo (el orden lo publica la web y la PC lo muest",
+ "notas": "2.4.13: asignar factura (CFDI) desde Pendientes de pago; buscar sin ventana (campo en el menu); Reparto como tablero (mapa arriba, carga abajo, sin pestanas Carga ni Donde va); zoom en el mapa del repartidor; ubicacion del repartidor con la pauta marcada por la nube (migracion 64).",
  "zip": {
-  "url": "https://github.com/Tortirey/panaderia-actualizaciones/releases/download/v2.4.12/PanaderiaPOS_2.4.12.zip",
+  "url": "https://github.com/Tortirey/panaderia-actualizaciones/releases/download/v2.4.13/PanaderiaPOS_2.4.13.zip",
   "requiere_desde": "2.4.0"
  },
  "completo": {
