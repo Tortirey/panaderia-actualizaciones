@@ -1,9 +1,9 @@
 {
- "version": "2.4.15",
+ "version": "2.4.16",
  "fecha": "2026-12-07",
- "notas": "2.4.15: doble clic en la ruta abre la nota; mostrador sin repetir notas; animacion entre tarjetas arreglada; Produccion en tarjetas con captura de adicional y existencia.",
+ "notas": "2.4.16: ya no se repiten numeros de renglon entre computadoras (los avisos de Revisar por renglones chocados); los renglones rechazados se arreglan solos al sincronizar.",
  "zip": {
-  "url": "https://github.com/Tortirey/panaderia-actualizaciones/releases/download/v2.4.15/PanaderiaPOS_2.4.15.zip",
+  "url": "https://github.com/Tortirey/panaderia-actualizaciones/releases/download/v2.4.16/PanaderiaPOS_2.4.16.zip",
   "requiere_desde": "2.4.0"
  },
  "completo": {
