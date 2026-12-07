@@ -1,9 +1,9 @@
 {
- "version": "2.4.13",
- "fecha": "2026-12-02",
- "notas": "2.4.13: asignar factura (CFDI) desde Pendientes de pago; buscar sin ventana (campo en el menu); Reparto como tablero (mapa arriba, carga abajo, sin pestanas Carga ni Donde va); zoom en el mapa del repartidor; ubicacion del repartidor con la pauta marcada por la nube (migracion 64).",
+ "version": "2.4.14",
+ "fecha": "2026-12-07",
+ "notas": "2.4.14: Ventas y entregas en una sola seccion (Cobrar, Hoy, Pendientes); al abrir baja primero lo mas nuevo de la nube; venta con fecha futura va a pedidos programados; hora de entrega por pedido; produccion con orden arrastrable y vista de tarjetas; Faltantes y compras en una pestana; se quita el b",
  "zip": {
-  "url": "https://github.com/Tortirey/panaderia-actualizaciones/releases/download/v2.4.13/PanaderiaPOS_2.4.13.zip",
+  "url": "https://github.com/Tortirey/panaderia-actualizaciones/releases/download/v2.4.14/PanaderiaPOS_2.4.14.zip",
   "requiere_desde": "2.4.0"
  },
  "completo": {
