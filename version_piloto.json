@@ -1,9 +1,9 @@
 {
- "version": "2.4.21",
- "fecha": "2026-12-07",
- "notas": "Clientes: casilla Requiere factura (persona fisica o moral). Moral: retencion de ISR 1.25 % se cobra (el precio de cada producto sube) o se descuenta (pagan neto); sale al final de la nota y del desglose de la factura.",
+ "version": "2.4.23",
+ "fecha": "2026-12-08",
+ "notas": "Arregla la sincronizacion de una laptop nueva (FOREIGN KEY al bajar pedidos). Incluye: ordenes de compra solo a mano, casilla de carga liberada por produccion (apagada) y el error de sincronizacion que ahora dice donde se rompe.",
  "zip": {
-  "url": "https://github.com/Tortirey/panaderia-actualizaciones/releases/download/v2.4.21/PanaderiaPOS_2.4.21.zip",
+  "url": "https://github.com/Tortirey/panaderia-actualizaciones/releases/download/v2.4.23/PanaderiaPOS_2.4.23.zip",
   "requiere_desde": "2.4.0"
  },
  "completo": {
