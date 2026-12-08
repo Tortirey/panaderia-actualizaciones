@@ -1,9 +1,9 @@
 {
- "version": "2.4.19",
+ "version": "2.4.20",
  "fecha": "2026-12-07",
- "notas": "Ruta de hoy: el doble clic en un cliente abre su nota (ticket, anular, reimprimir...) tambien con la ruta en vivo de la nube. Si el cliente aun no tiene venta ni pedido, avisa antes de abrir su ficha.",
+ "notas": "Nota centrada y botones parejos; sin PIN en los botones para el administrador; la carga del repartidor se reparte primero al cliente por cerrar (app v151).",
  "zip": {
-  "url": "https://github.com/Tortirey/panaderia-actualizaciones/releases/download/v2.4.19/PanaderiaPOS_2.4.19.zip",
+  "url": "https://github.com/Tortirey/panaderia-actualizaciones/releases/download/v2.4.20/PanaderiaPOS_2.4.20.zip",
   "requiere_desde": "2.4.0"
  },
  "completo": {
