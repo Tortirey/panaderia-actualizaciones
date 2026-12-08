@@ -1,9 +1,9 @@
 {
- "version": "2.4.23",
+ "version": "2.4.24",
  "fecha": "2026-12-08",
- "notas": "Arregla la sincronizacion de una laptop nueva (FOREIGN KEY al bajar pedidos). Incluye: ordenes de compra solo a mano, casilla de carga liberada por produccion (apagada) y el error de sincronizacion que ahora dice donde se rompe.",
+ "notas": "Arregla la sincronizacion de una laptop nueva: pedido fijo repetido (UNIQUE) y un dato que no encaja ya no frena el resto de la vuelta. Incluye lo de la 2.4.23.",
  "zip": {
-  "url": "https://github.com/Tortirey/panaderia-actualizaciones/releases/download/v2.4.23/PanaderiaPOS_2.4.23.zip",
+  "url": "https://github.com/Tortirey/panaderia-actualizaciones/releases/download/v2.4.24/PanaderiaPOS_2.4.24.zip",
   "requiere_desde": "2.4.0"
  },
  "completo": {
