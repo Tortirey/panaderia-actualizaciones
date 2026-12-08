@@ -1,9 +1,9 @@
 {
- "version": "2.4.20",
+ "version": "2.4.21",
  "fecha": "2026-12-07",
- "notas": "Nota centrada y botones parejos; sin PIN en los botones para el administrador; la carga del repartidor se reparte primero al cliente por cerrar (app v151).",
+ "notas": "Clientes: casilla Requiere factura (persona fisica o moral). Moral: retencion de ISR 1.25 % se cobra (el precio de cada producto sube) o se descuenta (pagan neto); sale al final de la nota y del desglose de la factura.",
  "zip": {
-  "url": "https://github.com/Tortirey/panaderia-actualizaciones/releases/download/v2.4.20/PanaderiaPOS_2.4.20.zip",
+  "url": "https://github.com/Tortirey/panaderia-actualizaciones/releases/download/v2.4.21/PanaderiaPOS_2.4.21.zip",
   "requiere_desde": "2.4.0"
  },
  "completo": {
