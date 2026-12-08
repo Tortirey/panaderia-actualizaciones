@@ -1,9 +1,9 @@
 {
- "version": "2.4.18",
+ "version": "2.4.19",
  "fecha": "2026-12-07",
- "notas": "2.4.18 (incluye la 2.4.17): modo en linea (la nube se baja cada 20 s y al abrir una pantalla); pedidos fijos esperan a bajar la nube (sin duplicados); cada PC se cuadra sola contra la nube (notas, abonos, gastos, pedidos) y avisa en Revisar; doble clic en un cliente sin nota abre su pedido; Cerrar p",
+ "notas": "Ruta de hoy: el doble clic en un cliente abre su nota (ticket, anular, reimprimir...) tambien con la ruta en vivo de la nube. Si el cliente aun no tiene venta ni pedido, avisa antes de abrir su ficha.",
  "zip": {
-  "url": "https://github.com/Tortirey/panaderia-actualizaciones/releases/download/v2.4.18/PanaderiaPOS_2.4.18.zip",
+  "url": "https://github.com/Tortirey/panaderia-actualizaciones/releases/download/v2.4.19/PanaderiaPOS_2.4.19.zip",
   "requiere_desde": "2.4.0"
  },
  "completo": {
