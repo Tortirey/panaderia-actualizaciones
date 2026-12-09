@@ -1,9 +1,9 @@
 {
- "version": "2.4.27",
+ "version": "2.4.28",
  "fecha": "2026-12-09",
- "notas": "2.4.27: Ruta de hoy con todo (sin pestana Tareas): Tareas programadas y Agregar tarea, doble clic edita la tarea, cobros por confirmar junto al mapa, tarjetas animadas; la nube recibe la ubicacion del repartidor en vivo (69).",
+ "notas": "Ruta de hoy: arrastrar tarjetas ahora es suave (sin temblor, la tarjeta queda tenue y la copia es transparente).",
  "zip": {
-  "url": "https://github.com/Tortirey/panaderia-actualizaciones/releases/download/v2.4.27/PanaderiaPOS_2.4.27.zip",
+  "url": "https://github.com/Tortirey/panaderia-actualizaciones/releases/download/v2.4.28/PanaderiaPOS_2.4.28.zip",
   "requiere_desde": "2.4.0"
  },
  "completo": {
