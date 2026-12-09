@@ -1,9 +1,9 @@
 {
- "version": "2.4.25",
+ "version": "2.4.26",
  "fecha": "2026-12-09",
- "notas": "Sincronizacion solida: un solo cierre de produccion a su hora, tareas del repartidor que no se borran entre computadoras, pedidos fijos y de la app sin duplicados, nada se publica sin la nube al dia, y arreglo de la nomina. ACTUALIZAR TODAS LAS COMPUTADORAS EL MISMO DIA.",
+ "notas": "El orden de la hoja de produccion que se acomoda en la PC llega a la app web y a las otras computadoras.",
  "zip": {
-  "url": "https://github.com/Tortirey/panaderia-actualizaciones/releases/download/v2.4.25/PanaderiaPOS_2.4.25.zip",
+  "url": "https://github.com/Tortirey/panaderia-actualizaciones/releases/download/v2.4.26/PanaderiaPOS_2.4.26.zip",
   "requiere_desde": "2.4.0"
  },
  "completo": {
