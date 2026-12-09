@@ -1,9 +1,9 @@
 {
- "version": "2.4.26",
+ "version": "2.4.27",
  "fecha": "2026-12-09",
- "notas": "El orden de la hoja de produccion que se acomoda en la PC llega a la app web y a las otras computadoras.",
+ "notas": "2.4.27: Ruta de hoy con todo (sin pestana Tareas): Tareas programadas y Agregar tarea, doble clic edita la tarea, cobros por confirmar junto al mapa, tarjetas animadas; la nube recibe la ubicacion del repartidor en vivo (69).",
  "zip": {
-  "url": "https://github.com/Tortirey/panaderia-actualizaciones/releases/download/v2.4.26/PanaderiaPOS_2.4.26.zip",
+  "url": "https://github.com/Tortirey/panaderia-actualizaciones/releases/download/v2.4.27/PanaderiaPOS_2.4.27.zip",
   "requiere_desde": "2.4.0"
  },
  "completo": {
