@@ -1,9 +1,9 @@
 {
- "version": "2.4.29",
+ "version": "2.4.30",
  "fecha": "2026-12-14",
- "notas": "Pedidos sin PC: desde la app web, crear, cambiar y cancelar un pedido pasa al instante en la nube. La PC aplica sola la actualizacion 70 de la nube.",
+ "notas": "Sucursal obligatoria al cargar pedidos sin sucursal, el programa se pone en el dia nuevo al pasar la medianoche, y la ventana se reacomoda al hacerla angosta.",
  "zip": {
-  "url": "https://github.com/Tortirey/panaderia-actualizaciones/releases/download/v2.4.29/PanaderiaPOS_2.4.29.zip",
+  "url": "https://github.com/Tortirey/panaderia-actualizaciones/releases/download/v2.4.30/PanaderiaPOS_2.4.30.zip",
   "requiere_desde": "2.4.0"
  },
  "completo": {
