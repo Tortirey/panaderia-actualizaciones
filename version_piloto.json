@@ -1,9 +1,9 @@
 {
- "version": "2.4.30",
- "fecha": "2026-12-14",
- "notas": "Sucursal obligatoria al cargar pedidos sin sucursal, el programa se pone en el dia nuevo al pasar la medianoche, y la ventana se reacomoda al hacerla angosta.",
+ "version": "2.4.31",
+ "fecha": "2026-12-15",
+ "notas": "Hora de entrega en la venta de hoy, tareas atrasadas del repartidor, ruta de la mano con la app (gana el ultimo cambio, revisa cada 5 s) y arrastre de tarjetas mas suave.",
  "zip": {
-  "url": "https://github.com/Tortirey/panaderia-actualizaciones/releases/download/v2.4.30/PanaderiaPOS_2.4.30.zip",
+  "url": "https://github.com/Tortirey/panaderia-actualizaciones/releases/download/v2.4.31/PanaderiaPOS_2.4.31.zip",
   "requiere_desde": "2.4.0"
  },
  "completo": {
