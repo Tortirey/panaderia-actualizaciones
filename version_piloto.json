@@ -1,9 +1,9 @@
 {
- "version": "2.4.31",
+ "version": "2.4.32",
  "fecha": "2026-12-15",
- "notas": "Hora de entrega en la venta de hoy, tareas atrasadas del repartidor, ruta de la mano con la app (gana el ultimo cambio, revisa cada 5 s) y arrastre de tarjetas mas suave.",
+ "notas": "Produccion reacomodada: Insumos y existencias (una sola tabla por prioridad, Pedir lo elegido), Tareas semanales aparte, ordenes de compra con siguiente paso, Aceptar diferencia y nombres del celular desde la nomina.",
  "zip": {
-  "url": "https://github.com/Tortirey/panaderia-actualizaciones/releases/download/v2.4.31/PanaderiaPOS_2.4.31.zip",
+  "url": "https://github.com/Tortirey/panaderia-actualizaciones/releases/download/v2.4.32/PanaderiaPOS_2.4.32.zip",
   "requiere_desde": "2.4.0"
  },
  "completo": {
