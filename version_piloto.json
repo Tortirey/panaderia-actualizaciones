@@ -1,9 +1,9 @@
 {
- "version": "2.4.32",
+ "version": "2.4.33",
  "fecha": "2026-12-15",
- "notas": "Produccion reacomodada: Insumos y existencias (una sola tabla por prioridad, Pedir lo elegido), Tareas semanales aparte, ordenes de compra con siguiente paso, Aceptar diferencia y nombres del celular desde la nomina.",
+ "notas": "Gastos: boton Deshacer importacion (toda o solo repetidos), con copia de lo quitado.",
  "zip": {
-  "url": "https://github.com/Tortirey/panaderia-actualizaciones/releases/download/v2.4.32/PanaderiaPOS_2.4.32.zip",
+  "url": "https://github.com/Tortirey/panaderia-actualizaciones/releases/download/v2.4.33/PanaderiaPOS_2.4.33.zip",
   "requiere_desde": "2.4.0"
  },
  "completo": {
