@@ -1,9 +1,9 @@
 {
- "version": "2.4.33",
+ "version": "2.4.34",
  "fecha": "2026-12-15",
- "notas": "Gastos: boton Deshacer importacion (toda o solo repetidos), con copia de lo quitado.",
+ "notas": "Reparto: boton Liberar en el recuadro de la carga, como Produccion en el celular.",
  "zip": {
-  "url": "https://github.com/Tortirey/panaderia-actualizaciones/releases/download/v2.4.33/PanaderiaPOS_2.4.33.zip",
+  "url": "https://github.com/Tortirey/panaderia-actualizaciones/releases/download/v2.4.34/PanaderiaPOS_2.4.34.zip",
   "requiere_desde": "2.4.0"
  },
  "completo": {
