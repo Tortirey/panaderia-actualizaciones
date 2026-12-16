@@ -1,9 +1,9 @@
 {
- "version": "2.4.34",
+ "version": "2.4.35",
  "fecha": "2026-12-15",
- "notas": "Reparto: boton Liberar en el recuadro de la carga, como Produccion en el celular.",
+ "notas": "Notas viejas pagadas en otra computadora ya se marcan pagadas; los abonos bajan antes que las notas; repaso unico de 45 dias; el aviso de la bajada dice que dato fallo.",
  "zip": {
-  "url": "https://github.com/Tortirey/panaderia-actualizaciones/releases/download/v2.4.34/PanaderiaPOS_2.4.34.zip",
+  "url": "https://github.com/Tortirey/panaderia-actualizaciones/releases/download/v2.4.35/PanaderiaPOS_2.4.35.zip",
   "requiere_desde": "2.4.0"
  },
  "completo": {
