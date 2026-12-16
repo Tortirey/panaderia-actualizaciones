@@ -1,9 +1,9 @@
 {
- "version": "2.4.35",
+ "version": "2.4.36",
  "fecha": "2026-12-15",
- "notas": "Notas viejas pagadas en otra computadora ya se marcan pagadas; los abonos bajan antes que las notas; repaso unico de 45 dias; el aviso de la bajada dice que dato fallo.",
+ "notas": "Correccion de datos en la nube (una sola vez): cierre de produccion del 05/12 queda el de Merida y se quita un renglon repetido del pedido 109.",
  "zip": {
-  "url": "https://github.com/Tortirey/panaderia-actualizaciones/releases/download/v2.4.35/PanaderiaPOS_2.4.35.zip",
+  "url": "https://github.com/Tortirey/panaderia-actualizaciones/releases/download/v2.4.36/PanaderiaPOS_2.4.36.zip",
   "requiere_desde": "2.4.0"
  },
  "completo": {
