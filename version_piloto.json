@@ -1,9 +1,9 @@
 {
- "version": "2.4.38",
+ "version": "2.4.39",
  "fecha": "2026-12-17",
- "notas": "2.4.38: personas con PIN propio (nube 74), el 1234 ya no sirve para dinero, nadie autoriza lo suyo",
+ "notas": "2.4.39: un solo control de usuarios (Ajustes > Nube > Usuarios), PIN de autorizacion por usuario, nube 75",
  "zip": {
-  "url": "https://github.com/Tortirey/panaderia-actualizaciones/releases/download/v2.4.38/PanaderiaPOS_2.4.38.zip",
+  "url": "https://github.com/Tortirey/panaderia-actualizaciones/releases/download/v2.4.39/PanaderiaPOS_2.4.39.zip",
   "requiere_desde": "2.4.0"
  },
  "completo": {
