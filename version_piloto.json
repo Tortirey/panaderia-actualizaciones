@@ -1,9 +1,9 @@
 {
- "version": "2.4.39",
- "fecha": "2026-12-17",
- "notas": "2.4.39: un solo control de usuarios (Ajustes > Nube > Usuarios), PIN de autorizacion por usuario, nube 75",
+ "version": "2.4.40",
+ "fecha": "2026-12-18",
+ "notas": "2.4.40: permisos de la nube por rol (nube 76, apagados de fabrica con rls_estricto), carga sin pisarse (api_v1_carga_item), errores de permiso visibles en el celular",
  "zip": {
-  "url": "https://github.com/Tortirey/panaderia-actualizaciones/releases/download/v2.4.39/PanaderiaPOS_2.4.39.zip",
+  "url": "https://github.com/Tortirey/panaderia-actualizaciones/releases/download/v2.4.40/PanaderiaPOS_2.4.40.zip",
   "requiere_desde": "2.4.0"
  },
  "completo": {
